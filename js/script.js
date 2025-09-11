@@ -14,7 +14,7 @@ const boardMembers = [
   { id: 10, name: "Rtr. Akshaya Balaji", position: "Professional Service Director" },
   { id: 11, name: "Rtr. Sabarish Ram", position: "Club Service Director" },
   { id: 12, name: "Rtr. Parameswaran", position: "Community Service Director" },
-  { id: 13, name: "Rtr. Praseej", position: "International Service Director" },
+  { id: 13, name: "Rtr. Praseeja", position: "International Service Director" },
   { id: 14, name: "Rtr. Hariharan", position: "Treasurer" },
   { id: 15, name: "Rtr. Pradeep Kumar", position: "Deputy Club Service" },
   { id: 16, name: "Rtr. Srinidhi", position: "Asst. Club Service" },
