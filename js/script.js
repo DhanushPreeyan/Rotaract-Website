@@ -24,7 +24,7 @@ const boardMembers = [
   { id: 20, name: "Rtr. Thamizh", position: "Editorial Team" },
   { id: 21, name: "Rtr. Aasthik Dharman", position: "Public Image Chairman" },
   { id: 22, name: "Rtr. Razul Parveen", position: "Joint Secretary" },
-  { id: 23, name: "Rtr. Preethika", position: "Green Rotaractor Head" },
+  { id: 23, name: "Rtr. Preethi", position: "Green Rotaractor Head" },
   { id: 24, name: "Rtr. Maniraja", position: "Editorial Mentor" },
   { id: 25, name: "Rtr. Reshma", position: "Deputy Sergeant at Arms" },
   { id: 26, name: "Rtr. Harini", position: "Chairman (Woman Development)" },

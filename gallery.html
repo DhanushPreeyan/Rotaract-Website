@@ -5,14 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gallery - Rotaract Club of Chennai Central</title>
   <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
   <!-- Navbar -->
   <nav class="navbar">
     <div class="nav-container">
       <div class="nav-logo">
-        <div class="logo-icon">R</div>
-        <span class="logo-text">Rotaract Chennai Central</span>
+        <div class="logo-icon"><img src="images/club-logo.jpg" alt="RAC Chennai Central Logo" class="club-logo"></div>
+        <span class="logo-text">RAC Chennai Central</span>
       </div>
       <ul class="nav-menu">
         <li><a href="index.html" class="nav-link">Home</a></li>
@@ -32,14 +33,34 @@
 
   <!-- Gallery Section -->
   <section class="gallery container">
-    <div class="gallery-grid">
-      <div class="gallery-item"><img src="images/event1.jpg" alt="Event 1"></div>
-      <div class="gallery-item"><img src="images/event2.jpg" alt="Event 2"></div>
-      <div class="gallery-item"><img src="images/event3.jpg" alt="Event 3"></div>
-      <div class="gallery-item"><img src="images/event4.jpg" alt="Event 4"></div>
-      <div class="gallery-item"><img src="images/event5.jpg" alt="Event 5"></div>
-      <div class="gallery-item"><img src="images/event6.jpg" alt="Event 6"></div>
+    <!-- First 6 images in 2x3 grid -->
+    <div class="gallery-grid-2x3">
+      <div class="gallery-item"><img src="images/Rising Sun Reveal.jpg" alt="Rising Sun Reveal"></div>
+      <div class="gallery-item"><img src="images/Rising Sun Invite.jpg" alt="Rising Sun Invite"></div>
+      <div class="gallery-item"><img src="images/Guest of Honour Poster.jpg" alt="Guest of Honour Poster"></div>
+      <div class="gallery-item"><img src="images/President collaring.jpg" alt="President collaring"></div>
+      <div class="gallery-item"><img src="images/President 25-26.jpg" alt="President 25-26"></div>
+      <div class="gallery-item"><img src="images/President & Secretary.jpg" alt="President & Secretary 25 -26"></div>
+    </div>
+
+    <!-- Additional images in regular grid -->
+    <div class="gallery-grid-additional">
+      <div class="gallery-item"><img src="images/5th Installation Group Photo.jpg" alt="5th Installation Group Photo"></div><br>
+      <div class="gallery-item"><img src="images/RAC CC Group photo.jpg" alt="RAC CC Group photo"></div><br>
+      <div class="gallery-item"><img src="images/First Official Meeting.jpg" alt="First Official Meeting"></div><br>
+      <div class="gallery-item"><img src="images/Group Photo 1.jpg" alt="Group Photo 1"></div><br>
     </div>
   </section>
+    <!-- Footer (same as index.html) -->
+<div id="footer"></div>
+<script>
+    fetch("footer.html")
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById("footer").innerHTML = data;
+    });
+</script>
+
+    <script src="js/script.js"></script>
 </body>
 </html>

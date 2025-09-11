@@ -5,14 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact - Rotaract Club of Chennai Central</title>
   <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
   <!-- Navbar -->
   <nav class="navbar">
     <div class="nav-container">
       <div class="nav-logo">
-        <div class="logo-icon">R</div>
-        <span class="logo-text">Rotaract Chennai Central</span>
+        <div class="logo-icon"><img src="images/club-logo.jpg" alt="RAC Chennai Central Logo" class="club-logo"></div>
+        <span class="logo-text">RAC Chennai Central</span>
       </div>
       <ul class="nav-menu">
         <li><a href="index.html" class="nav-link">Home</a></li>
@@ -35,21 +36,33 @@
     <div class="contact-grid">
       <div class="contact-info">
         <h2>Get in Touch</h2>
-        <p>Email: <a href="mailto:rotaractchennai@gmail.com">rotaractchennai@gmail.com</a></p>
-        <p>Phone: +91 98765 43210</p>
-        <p>Address: No.123, Anna Salai, Chennai, Tamil Nadu, India</p>
+        <p>Email: <a href="mailto:dhanushpreeyan13@gmail.com">dhanushpreeyan13@gmail.com</a></p>
+        <p>Phone: +91 73584 76894</p>
       </div>
 
       <div class="contact-form">
         <h2>Send Us a Message</h2>
         <form>
-          <input type="text" placeholder="Your Name" required>
-          <input type="email" placeholder="Your Email" required>
-          <textarea placeholder="Your Message" rows="5" required></textarea>
-          <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
+          <input type="text" placeholder="Your Name" required><br>
+          <input type="email" placeholder="Your Email" required><br>
+          <textarea placeholder="Your Message" rows="5" required></textarea><br>
+          <button type="submit" class="btn btn-primary">Send Message</button><br>
+        </form><br>
       </div>
     </div>
   </section>
+    <!-- Footer (same as index.html) -->
+<div id="footer"></div>
+<script>
+    fetch("footer.html")
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById("footer").innerHTML = data;
+    });
+</script>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
+
+
