@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
+
 <body>
   <!-- Navbar -->
   <nav class="navbar">
@@ -34,34 +36,121 @@
   <!-- Events Section -->
   <section class="events container">
     <div class="events-grid">
+      <!-- Event 1 -->
       <div class="event-card">
-        <h3>Tree Plantation Drive</h3>
-        <p>We planted 500+ saplings across Chennai to promote environmental awareness.</p>
+        <div class="event-image">
+          <img src="images/club-logo.jpg" alt="Club Orientation">
+        </div>
+        <div class="event-content">
+          <h3>Club Orientation</h3>
+          <p>Club orientation is a great way to get to know your club members and learn about the club's activities and
+            events. It's a great way to get started and make new friends.</p>
+          <div class="event-meta">
+            <span><i class="far fa-calendar-alt"></i> July 15, 2024</span>
+            <span><i class="fas fa-map-marker-alt"></i> Club Hall, Chennai</span>
+          </div>
+        </div>
       </div>
+
+      <!-- Event 2 -->
       <div class="event-card">
-        <h3>Blood Donation Camp</h3>
-        <p>Organized with local hospitals, helping save 200+ lives.</p>
+        <div class="event-image">
+          <img src="images/club-logo.jpg" alt="Tentkotta">
+        </div>
+        <div class="event-content">
+          <h3>Tentkotta</h3>
+          <p>Tentkotta is a great way to get to know your club members and learn about the club's activities and
+            events. It's a great way to get started and make new friends.</p>
+          <div class="event-meta">
+            <span><i class="far fa-calendar-alt"></i> August 20, 2024</span>
+            <span><i class="fas fa-map-marker-alt"></i> Private Theater</span>
+          </div>
+        </div>
       </div>
+
+      <!-- Event 3 -->
       <div class="event-card">
-        <h3>Beach Cleanup</h3>
-        <p>Volunteers worked together to restore the beauty of Marina Beach.</p>
+        <div class="event-image">
+          <img src="images/club-logo.jpg" alt="Green Diwali">
+        </div>
+        <div class="event-content">
+          <h3>Green Diwali</h3>
+          <p>Green Diwali is a great way to get to know your club members and learn about the club's activities and
+            events. It's a great way to get started and make new friends.</p>
+          <div class="event-meta">
+            <span><i class="far fa-calendar-alt"></i> October 30, 2024</span>
+            <span><i class="fas fa-map-marker-alt"></i> Community Center</span>
+          </div>
+        </div>
       </div>
+
+      <!-- Event 4 -->
       <div class="event-card">
-        <h3>Career Guidance Workshop</h3>
-        <p>Empowering students with knowledge and skills for future success.</p>
-      </div><br>
+        <div class="event-image">
+          <img src="images/club-logo.jpg" alt="The Bidding Arena">
+        </div>
+        <div class="event-content">
+          <h3>The Bidding Arena</h3>
+          <p>The Bidding Arena is a great way to get to know your club members and learn about the club's activities and
+            events. It's a great way to get started and make new friends.</p>
+          <div class="event-meta">
+            <span><i class="far fa-calendar-alt"></i> November 10, 2024</span>
+            <span><i class="fas fa-map-marker-alt"></i> Conference Hall</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
-    <!-- Footer +-->
-<div id="footer"></div>
-<script>
+
+  <!-- Upcoming Projects Section -->
+  <section class="upcoming-projects container" style="padding-top: 0;">
+    <header class="page-header" style="padding-top: 40px; padding-bottom: 40px;">
+      <h2>Upcoming Projects</h2>
+      <p>Stay tuned for what's coming next!</p>
+    </header>
+    <div class="events-grid">
+      <!-- Upcoming Event 1 -->
+      <div class="event-card">
+        <div class="event-image">
+          <img src="images/club-logo.jpg" alt="Upcoming Project 1">
+        </div>
+        <div class="event-content">
+          <h3>Community Health Camp</h3>
+          <p>We are planning a large-scale health camp to provide free checkups and basic medication to underprivileged
+            communities in North Chennai.</p>
+          <div class="event-meta">
+            <span><i class="far fa-calendar-alt"></i> January 15, 2025</span>
+            <span><i class="fas fa-map-marker-alt"></i> North Chennai</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Upcoming Event 2 -->
+      <div class="event-card">
+        <div class="event-image">
+          <img src="images/club-logo.jpg" alt="Upcoming Project 2">
+        </div>
+        <div class="event-content">
+          <h3>Literacy Drive 2025</h3>
+          <p>An initiative to donate books and educational supplies to government schools, along with weekend teaching
+            sessions by our volunteers.</p>
+          <div class="event-meta">
+            <span><i class="far fa-calendar-alt"></i> February 20, 2025</span>
+            <span><i class="fas fa-map-marker-alt"></i> Government Schools, Chennai</span>
+          </div>
+        </div>
+      </div>
+    </div> <br>
+  </section>
+  <!-- Footer +-->
+  <div id="footer"></div>
+  <script>
     fetch("footer.html")
-    .then(response => response.text())
-    .then(data => {
+      .then(response => response.text())
+      .then(data => {
         document.getElementById("footer").innerHTML = data;
-    });
-</script>
+      });
+  </script>
 
-    <script src="js/script.js"></script>
+  <script src="js/script.js"></script>
 </body>
-
